@@ -24,6 +24,7 @@ I'm a Computer Science student interested in building practical AI/ML solutions 
 
 - Semantic Resume Matcher
 - Sentiment Analysis using NLP & Deep Learning
+- Speech Emotion Recognition using CNN-LSTM
 
 ### 🤝 Connect With Me
 
