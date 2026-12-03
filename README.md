@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**Pranjal-master/Pranjal-master** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Pranjal Chaurasia 👋
 
-Here are some ideas to get you started:
+### AI/ML Enthusiast | Python Developer | B.Tech CSE
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student interested in building practical AI/ML solutions and solving real-world problems through technology.
+
+- 🔭 Currently working on AI/ML and NLP projects
+- 🌱 Learning Generative AI, RAG and LLM applications
+- 💻 Interested in Machine Learning, Deep Learning and DSA
+- 🎯 Aspiring Software Development / AI Engineer
+
+### 🛠️ Technical Skills
+
+**Languages:** Python, Java
+
+**AI/ML:** Machine Learning, Deep Learning, NLP, Transformers
+
+**Libraries:** NumPy, Pandas, Matplotlib, Seaborn, PyTorch
+
+**Tools:** Git, GitHub, VS Code
+
+### 🚀 Featured Projects
+
+- Semantic Resume Matcher
+- Sentiment Analysis using NLP & Deep Learning
+
+### 🤝 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/pranjal-chaurasia-853413327
+- GitHub: https://github.com/Pranjal-master
